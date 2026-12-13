@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-channel",
+    "name": "Your First Channel",
+    "description": "Replace this sample with a channel you are authorised to stream.",
+    "category": "Ghana",
+    "country": "GH",
+    "logoText": "TV",
+    "streamUrl": "",
+    "streamType": "hls"
+  }
+]
